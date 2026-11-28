@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://www.france24.com/en/russia-tests-nato-s-eastern-defences",
-    "title": "Russia tests NATO’s eastern defences",
-    "source": "France 24",
-    "published_at": "2026-11-21T16:13:43.683425+00:00"
-  },
-  {
-    "url": "https://www.thehindu.com/news/international/iran-says-allies-china-russia-oppose-change-in-nuclear-doctrine/article71728084.ece",
-    "title": "Iran says allies China, Russia oppose change in nuclear doctrine",
-    "source": "The Hindu International",
-    "published_at": "2026-11-21T16:13:47.689216+00:00"
-  },
-  {
-    "url": "https://www.thehindu.com/news/international/iran-us-negotiations-stalled-over-uranium-enrichment-dispute-mediators-warn-of-renewed-conflict-says-reports/article71727934.ece",
-    "title": "Iran-U.S. negotiations stalled over uranium enrichment dispute, mediators warn of renewed conflict, says reports",
-    "source": "The Hindu International",
-    "published_at": "2026-11-21T16:13:51.008197+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/middle-east/iran-news/article-915637",
-    "title": "'All jets safe': CENTCOM denies Iran's claim that it damage F-16 fighter jet",
-    "source": "The Jerusalem Post",
-    "published_at": "2026-11-21T16:13:55.026283+00:00"
-  },
-  {
-    "url": "https://www.dailysabah.com/world/mid-east/gaza-aid-mission-turns-deadly-as-israeli-strike-kills-3-palestinians",
-    "title": "Gaza aid mission turns deadly as Israeli strike kills 3 Palestinians",
-    "source": "Daily Sabah [Turkey - pro-government]",
-    "published_at": "2026-11-21T16:13:58.507218+00:00"
-  },
-  {
-    "url": "https://www.dailysabah.com/world/mid-east/israeli-settler-attacks-devastate-palestinian-olive-groves",
-    "title": "Israeli settler attacks devastate Palestinian olive groves",
-    "source": "Daily Sabah [Turkey - pro-government]",
-    "published_at": "2026-11-21T16:14:02.459637+00:00"
-  },
-  {
     "url": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
     "title": "Russia-bound ship attacked in Gulf of Finland",
     "source": "BBC World",
@@ -1132,5 +1096,41 @@
     "title": "UN-backed court rejects Argentine bid to halt Falklands oil project",
     "source": "Al-Monitor",
     "published_at": "2026-11-28T15:25:10.917110+00:00"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "source": "BBC World",
+    "published_at": "2026-11-28T18:10:55.143228+00:00"
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+    "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+    "source": "The Guardian World",
+    "published_at": "2026-11-28T18:10:59.983256+00:00"
+  },
+  {
+    "url": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk",
+    "title": "Counter-terrorism police watching far-right group who pose as security guards",
+    "source": "The Guardian World",
+    "published_at": "2026-11-28T18:11:04.340782+00:00"
+  },
+  {
+    "url": "https://www.thehindu.com/news/international/at-least-nine-reported-killed-across-ukraine-while-russia-downs-near-record-number-of-drones/article71755315.ece",
+    "title": "At least nine reported killed across Ukraine, while Russia downs near-record number of drones",
+    "source": "The Hindu International",
+    "published_at": "2026-11-28T18:11:09.359204+00:00"
+  },
+  {
+    "url": "https://www.al-monitor.com/originals/2026/11/risk-losing-power-netanyahu-makes-long-shot-unity-appeal-rival-eisenkot",
+    "title": "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot",
+    "source": "Al-Monitor",
+    "published_at": "2026-11-28T18:11:14.495849+00:00"
+  },
+  {
+    "url": "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports",
+    "title": "US military repelled drones at UK airbase this month, FT reports",
+    "source": "Al-Monitor",
+    "published_at": "2026-11-28T18:11:19.627184+00:00"
   }
 ]

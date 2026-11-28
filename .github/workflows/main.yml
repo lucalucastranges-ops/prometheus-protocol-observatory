@@ -16,6 +16,16 @@ on:
         required: false
         default: false
         type: boolean
+      publish_source:
+        description: "Limita la pubblicazione a una fonte esatta"
+        required: false
+        default: ""
+        type: string
+      publish_limit:
+        description: "Numero massimo di articoli da pubblicare"
+        required: false
+        default: "6"
+        type: string
   schedule:
     # Poll every two hours, offset from the top of the hour to reduce scheduler load.
     # telegram_publisher.py applies Rome-local slots and same-day recovery.
@@ -52,9 +62,16 @@ jobs:
       - name: Pulizia archivio settimanale
         run: python3 -c "from news_collector import clean_published_articles; clean_published_articles()"
       - name: Pubblica notizie nuove su Telegram
-        run: python3 telegram_publisher.py --scheduled
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 telegram_publisher.py
+          else
+            python3 telegram_publisher.py --scheduled
+          fi
         env:
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+          PUBLISH_SOURCE: ${{ github.event_name == 'workflow_dispatch' && inputs.publish_source || '' }}
+          PUBLISH_LIMIT: ${{ github.event_name == 'workflow_dispatch' && inputs.publish_limit || '6' }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

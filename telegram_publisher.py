@@ -10,6 +10,11 @@ DRY_RUN = os.environ.get("DRY_RUN", "false").lower() == "true"
 OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY")
 OPENAI_MODEL = os.environ.get("OPENAI_MODEL", "gpt-5-mini")
 TELEGRAM_MESSAGE_LIMIT = 4096
+PUBLISH_SOURCE = os.environ.get("PUBLISH_SOURCE", "").strip()
+try:
+    PUBLISH_LIMIT = max(1, int(os.environ.get("PUBLISH_LIMIT", "6")))
+except ValueError:
+    PUBLISH_LIMIT = 6
 ROME = ZoneInfo("Europe/Rome")
 STATE_FILE = "publisher_state.json"
 CYCLE_HOURS = (7, 12, 15, 17, 22)

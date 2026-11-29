@@ -29,7 +29,7 @@ on:
   schedule:
     # Poll every two hours, offset from the top of the hour to reduce scheduler load.
     # telegram_publisher.py applies Rome-local slots and same-day recovery.
-    - cron: '*/15 * * * *'
+    - cron: '7,22,37,52 * * * *'
 
 permissions:
   contents: read

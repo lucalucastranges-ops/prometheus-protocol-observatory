@@ -1,107 +1,5 @@
 [
   {
-    "url": "https://www.theguardian.com/australia-news/2026/nov/22/man-found-dead-on-flinders-island-linked-to-shooting-of-police-officer-tasmanian-authorities-say",
-    "title": "Man found dead on Flinders Island believed to have been shot by officer, police say",
-    "source": "The Guardian World",
-    "published_at": "2026-11-22T06:20:56.074091+00:00"
-  },
-  {
-    "url": "https://www.rferl.org/a/iran-electricity-ration-bread-trump-/33903259.html",
-    "title": "Iran To Ration Electricity As World Awaits Trump's Next Move",
-    "source": "Radio Free Europe",
-    "published_at": "2026-11-22T06:21:00.620714+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/middle-east/article-915667",
-    "title": "'Through blood and fire': Settlers attack Palestinian property across at least four West Bank sites",
-    "source": "The Jerusalem Post",
-    "published_at": "2026-11-22T06:21:04.560502+00:00"
-  },
-  {
-    "url": "https://www.theguardian.com/australia-news/2026/nov/22/victoria-election-2026-what-are-parties-promising-energy-policy",
-    "title": "‘No time for a culture war’: Victoria’s electricity supply is at risk. Can it avoid power shortages and bill shocks?",
-    "source": "The Guardian World",
-    "published_at": "2026-11-22T06:21:09.271816+00:00"
-  },
-  {
-    "url": "https://www.theguardian.com/world/2026/nov/22/military-ai-event-berlin-kraftwerk-arts-complex",
-    "title": "‘Serious error of judgment’: outrage over military AI event at Berlin arts complex",
-    "source": "The Guardian World",
-    "published_at": "2026-11-22T08:31:51.804931+00:00"
-  },
-  {
-    "url": "https://www.france24.com/en/europe/20261122-live-finland-says-war-spilling-over-after-baltic-sea-drone-strike-on-russian-cargo-ship",
-    "title": "Live: Finland says Ukraine war 'spilling over' after Baltic Sea drone strike on Russian ship",
-    "source": "France 24",
-    "published_at": "2026-11-22T08:31:55.000576+00:00"
-  },
-  {
-    "url": "https://www.france24.com/en/middle-east/20261122-bahrain-accuses-iran-of-striking-industrial-site-as-tankers-hit-in-hormuz",
-    "title": "Bahrain accuses Iran of striking industrial site as tankers hit in Hormuz",
-    "source": "France 24",
-    "published_at": "2026-11-22T08:31:58.621383+00:00"
-  },
-  {
-    "url": "https://www.france24.com/en/former-italian-police-chief-found-dead",
-    "title": "Former Italian police chief found dead",
-    "source": "France 24",
-    "published_at": "2026-11-22T11:09:39.673410+00:00"
-  },
-  {
-    "url": "https://www.thehindu.com/news/international/saudi-led-coalition-says-it-intercepted-houthi-missile-in-western-region/article71731039.ece",
-    "title": "Saudi-led coalition says it intercepted Houthi missile in western region",
-    "source": "The Hindu International",
-    "published_at": "2026-11-22T11:09:43.207034+00:00"
-  },
-  {
-    "url": "https://www.dailysabah.com/world/mid-east/hamas-urges-mediator-action-after-israeli-strike-kills-3-in-gaza",
-    "title": "Hamas urges mediator action after Israeli strike kills 3 in Gaza",
-    "source": "Daily Sabah [Turkey - pro-government]",
-    "published_at": "2026-11-22T11:09:46.491108+00:00"
-  },
-  {
-    "url": "https://www.dailysabah.com/world/mid-east/israel-us-reportedly-working-on-joint-plans-for-iran-escalation",
-    "title": "Israel, US reportedly working on joint plans for Iran escalation",
-    "source": "Daily Sabah [Turkey - pro-government]",
-    "published_at": "2026-11-22T11:09:50.897300+00:00"
-  },
-  {
-    "url": "https://www.france24.com/en/technology/20261122-nato-faces-sovereignty-dilemma-as-militaries-rely-on-private-tech-ai",
-    "title": "NATO faces sovereignty dilemma as militaries rely on private tech, AI",
-    "source": "France 24",
-    "published_at": "2026-11-22T11:09:54.322174+00:00"
-  },
-  {
-    "url": "https://www.dailysabah.com/world/europe/russian-strike-kills-1-near-kyiv-as-cargo-ship-burns-in-baltic",
-    "title": "Russian strike kills 1 near Kyiv as cargo ship burns in Baltic",
-    "source": "Daily Sabah [Turkey - pro-government]",
-    "published_at": "2026-11-22T13:40:48.199648+00:00"
-  },
-  {
-    "url": "https://www.dailysabah.com/politics/report-urges-turkiye-to-enhance-tech-capacity-for-fusion-power/news",
-    "title": "Report urges Türkiye to enhance tech capacity for fusion power",
-    "source": "Daily Sabah [Turkey - pro-government]",
-    "published_at": "2026-11-22T13:40:51.561198+00:00"
-  },
-  {
-    "url": "https://www.dailysabah.com/world/mid-east/bahrain-industrial-site-us-positions-targeted-by-fresh-iran-strikes",
-    "title": "Bahrain industrial site, US positions targeted by fresh Iran strikes",
-    "source": "Daily Sabah [Turkey - pro-government]",
-    "published_at": "2026-11-22T13:40:54.429286+00:00"
-  },
-  {
-    "url": "https://www.dailysabah.com/politics/diplomacy/fm-stresses-no-troops-to-yemen-yet-as-ankara-focuses-on-saudi-defense",
-    "title": "FM stresses no troops to Yemen yet as Ankara focuses on Saudi defense",
-    "source": "Daily Sabah [Turkey - pro-government]",
-    "published_at": "2026-11-22T13:40:58.239105+00:00"
-  },
-  {
-    "url": "https://www.dailysabah.com/life/travel/japans-rabbit-island-hides-wartime-secrets-under-its-fluffy-exterior",
-    "title": "Japan's Rabbit Island hides wartime secrets under its fluffy exterior",
-    "source": "Daily Sabah [Turkey - pro-government]",
-    "published_at": "2026-11-22T13:41:01.484898+00:00"
-  },
-  {
     "url": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
     "title": "Explosion on Russian ship at Libya port likely caused by drone attack, officials say",
     "source": "BBC World",
@@ -1060,5 +958,41 @@
     "title": "US military repelled drones at UK airbase this month, FT reports",
     "source": "Al-Monitor",
     "published_at": "2026-11-28T18:11:19.627184+00:00"
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
+    "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+    "source": "The Guardian World",
+    "published_at": "2026-11-29T15:20:41.522746+00:00"
+  },
+  {
+    "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+    "title": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
+    "source": "The Guardian World",
+    "published_at": "2026-11-29T15:20:45.933735+00:00"
+  },
+  {
+    "url": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability",
+    "title": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
+    "source": "France 24",
+    "published_at": "2026-11-29T15:20:49.080511+00:00"
+  },
+  {
+    "url": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports",
+    "title": "Neutral Swiss vote on whether to ease restrictions on arms exports",
+    "source": "France 24",
+    "published_at": "2026-11-29T15:20:52.546219+00:00"
+  },
+  {
+    "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+    "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+    "source": "France 24",
+    "published_at": "2026-11-29T15:20:55.675761+00:00"
+  },
+  {
+    "url": "https://www.thehindu.com/news/international/taiwan-votes-to-end-nuclear-free-homeland-policy-reopen-door-to-nuclear-power-use/article71756990.ece",
+    "title": "Taiwan votes to end 'nuclear-free homeland' policy; reopen door to nuclear power use",
+    "source": "The Hindu International",
+    "published_at": "2026-11-29T15:20:58.901941+00:00"
   }
 ]

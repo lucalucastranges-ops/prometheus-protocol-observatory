@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss",
-    "title": "Russia's own figures show almost 500,000 deaths in war in Ukraine",
-    "source": "BBC World",
-    "published_at": "2026-11-25T06:23:11.363309+00:00"
-  },
-  {
-    "url": "https://www.theguardian.com/us-news/2026/nov/24/kilmar-abrego-garcia-leaves-us",
-    "title": "Kilmar Ábrego García, man at center of Trump deportation battle, leaves US",
-    "source": "The Guardian World",
-    "published_at": "2026-11-25T06:23:15.471763+00:00"
-  },
-  {
-    "url": "https://www.france24.com/en/americas/20261124-new-york-jury-convicts-huawei-of-stealing-trade-secrets",
-    "title": "New York jury convicts Huawei of stealing trade secrets",
-    "source": "France 24",
-    "published_at": "2026-11-25T06:23:20.259671+00:00"
-  },
-  {
-    "url": "https://www.thehindu.com/news/international/india-nepal-joint-military-exercise-begins-in-rupandehi/article71741260.ece",
-    "title": "India-Nepal joint military exercise begins in Rupandehi",
-    "source": "The Hindu International",
-    "published_at": "2026-11-25T06:23:23.923046+00:00"
-  },
-  {
-    "url": "https://www.thehindu.com/news/international/israeli-defence-minister-says-iran-is-developing-chemical-weapons/article71740979.ece",
-    "title": "Israeli Defence Minister says Iran is developing chemical weapons",
-    "source": "The Hindu International",
-    "published_at": "2026-11-25T06:23:26.597837+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/middle-east/iran-news/article-916036",
-    "title": "Trump says toppling Iran's regime is 'probably doable,' but not his war goal",
-    "source": "The Jerusalem Post",
-    "published_at": "2026-11-25T06:23:30.303646+00:00"
-  },
-  {
     "url": "https://www.bbc.co.uk/news/articles/cw24e17v9e51o?at_medium=RSS&at_campaign=rss",
     "title": "My family died in Ukraine. My mum blamed Zelensky's troops - the truth is complicated",
     "source": "BBC World",
@@ -754,5 +718,41 @@
     "title": "Somalia: UN Security Council Renews Al-Shabaab Sanctions, Tightens Measures Against Weapons and Financing",
     "source": "AllAfrica [Africa - independent aggregator]",
     "published_at": "2026-12-01T21:31:34.280841+00:00"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+    "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+    "source": "BBC World",
+    "published_at": "2026-12-02T06:31:10.047904+00:00"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+    "title": "China tested a new space-based weapon, Pentagon says",
+    "source": "BBC World",
+    "published_at": "2026-12-02T06:31:15.983229+00:00"
+  },
+  {
+    "url": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast",
+    "title": "The hospital bombed in a ceasefire – podcast",
+    "source": "The Guardian World",
+    "published_at": "2026-12-02T06:31:22.409445+00:00"
+  },
+  {
+    "url": "https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit",
+    "title": "Xi says China and North Korea reached 'important' agreements during Kim's state visit",
+    "source": "France 24",
+    "published_at": "2026-12-02T06:31:29.640778+00:00"
+  },
+  {
+    "url": "https://www.thehindu.com/news/international/houthi-media-report-saudi-strikes-on-several-cities-in-yemen/article71768041.ece",
+    "title": "Houthi media report Saudi strikes on several cities in Yemen",
+    "source": "The Hindu International",
+    "published_at": "2026-12-02T06:31:36.864196+00:00"
+  },
+  {
+    "url": "https://www.thehindu.com/news/international/iranian-drone-that-killed-6-soldiers-in-kuwait-evaded-us-defences-army-inquiry-says/article71768004.ece",
+    "title": "Iranian drone that killed 6 soldiers in Kuwait evaded U.S. defences, Army inquiry says",
+    "source": "The Hindu International",
+    "published_at": "2026-12-02T06:31:44.226029+00:00"
   }
 ]

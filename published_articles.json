@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-    "title": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live",
-    "source": "The Guardian World",
-    "published_at": "2026-12-01T11:31:18.542533+00:00"
-  },
-  {
-    "url": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
-    "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
-    "source": "The Guardian World",
-    "published_at": "2026-12-01T11:31:25.534035+00:00"
-  },
-  {
-    "url": "https://www.theguardian.com/business/live/2026/dec/01/uk-annual-house-price-growth-stalls-november-higher-living-costs-mortgage-rates-bite-thames-water-oil-prices-live-updates",
-    "title": "British factories boosted by spending on AI and defence, survey shows - business live",
-    "source": "The Guardian World",
-    "published_at": "2026-12-01T11:31:32.252890+00:00"
-  },
-  {
-    "url": "https://www.france24.com/en/video/20261201-israeli-parliament-takes-first-step-to-overturn-netanyahu-s-judicial-reforms",
-    "title": "Israeli parliament takes first step to overturn Netanyahu's judicial reforms",
-    "source": "France 24",
-    "published_at": "2026-12-01T11:31:37.461100+00:00"
-  },
-  {
-    "url": "https://www.thehindu.com/news/international/china-says-reports-of-satellite-activity-during-pahalgam-terror-attack-are-ill-motivated/article71763555.ece",
-    "title": "China says reports of satellite activity during Pahalgam terror attack are ‘ill-motivated’",
-    "source": "The Hindu International",
-    "published_at": "2026-12-01T11:31:42.479460+00:00"
-  },
-  {
-    "url": "https://www.al-monitor.com/originals/2026/12/houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military",
-    "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border: Yemeni military sources to AFP",
-    "source": "Al-Monitor",
-    "published_at": "2026-12-01T11:31:46.485757+00:00"
-  },
-  {
     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
     "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
     "source": "BBC World",
@@ -1024,5 +988,41 @@
     "title": "Exclusive-Chinese experts installed machinery at Iranian factory run by US-sanctioned aerospace firm, sources say",
     "source": "Al-Monitor",
     "published_at": "2026-12-08T11:31:34.264417+00:00"
+  },
+  {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/08/was-vandalised-king-jarrah-lives-but-500-year-old-trees-future-in-doubt-as-engineers-assess-risk-of-collapse",
+    "title": "WA’s vandalised King Jarrah lives – but 500-year-old tree’s future in doubt as engineers assess risk of collapse",
+    "source": "The Guardian World",
+    "published_at": "2026-12-08T11:46:03.910362+00:00"
+  },
+  {
+    "url": "https://www.thehindu.com/news/international/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/article71790266.ece",
+    "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
+    "source": "The Hindu International",
+    "published_at": "2026-12-08T11:46:07.763435+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/iran-news/article-917482",
+    "title": "US officials deny plans for strikes on Iran, accuse Netanyahu of attempting to 'manufacture war'",
+    "source": "The Jerusalem Post",
+    "published_at": "2026-12-08T11:46:18.220260+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/iran-news/article-917471",
+    "title": "Chinese experts installed machinery at Iranian factory run by US-sanctioned aerospace firm",
+    "source": "The Jerusalem Post",
+    "published_at": "2026-12-08T11:46:21.185395+00:00"
+  },
+  {
+    "url": "https://allafrica.com/stories/202612080271.html",
+    "title": "Somalia: Fighting Continues in Baidoa for Third Day As Rival Forces Dispute Control",
+    "source": "AllAfrica [Africa - independent aggregator]",
+    "published_at": "2026-12-08T11:46:24.255313+00:00"
+  },
+  {
+    "url": "https://allafrica.com/stories/202612080015.html",
+    "title": "Mali: Military Killed, Mutilated Civilians On Ethnic Basis",
+    "source": "AllAfrica [Africa - independent aggregator]",
+    "published_at": "2026-12-08T11:46:27.439802+00:00"
   }
 ]

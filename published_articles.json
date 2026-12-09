@@ -1,11 +1,5 @@
 [
   {
-    "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-    "title": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say",
-    "source": "BBC World",
-    "published_at": "2026-12-02T21:31:13.501668+00:00"
-  },
-  {
     "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
     "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
     "source": "The Guardian World",
@@ -1096,5 +1090,41 @@
     "title": "Israeli airstrike kills two in Gaza as heavy rains soak tent encampments",
     "source": "Al-Monitor",
     "published_at": "2026-12-09T16:46:20.887416+00:00"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+    "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+    "source": "BBC World",
+    "published_at": "2026-12-09T21:31:27.260858+00:00"
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+    "title": "Knesset to vote on installing new Israeli government on Thursday",
+    "source": "The Guardian World",
+    "published_at": "2026-12-09T21:31:32.987791+00:00"
+  },
+  {
+    "url": "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing",
+    "title": "Four men arrested near RAF Fairford cleared of criminal wrongdoing",
+    "source": "The Guardian World",
+    "published_at": "2026-12-09T21:31:37.586604+00:00"
+  },
+  {
+    "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral",
+    "title": "Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral",
+    "source": "France 24",
+    "published_at": "2026-12-09T21:31:41.544120+00:00"
+  },
+  {
+    "url": "https://www.thehindu.com/news/international/hezbollah-supporters-block-roads-for-hours-in-show-of-force-against-government/article71796966.ece",
+    "title": "Hezbollah supporters block roads for hours in show of force against government",
+    "source": "The Hindu International",
+    "published_at": "2026-12-09T21:31:44.847808+00:00"
+  },
+  {
+    "url": "https://www.al-monitor.com/originals/2026/12/houthis-strike-landmark-tower-saudi-capital-injuring-13",
+    "title": "Houthis strike landmark tower in Saudi capital injuring 13",
+    "source": "Al-Monitor",
+    "published_at": "2026-12-09T21:31:48.707534+00:00"
   }
 ]

@@ -1,11 +1,5 @@
 [
   {
-    "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
-    "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-    "source": "BBC World",
-    "published_at": "2026-12-02T11:31:11.416782+00:00"
-  },
-  {
     "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin",
     "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
     "source": "The Guardian World",
@@ -1060,5 +1054,41 @@
     "title": "Iran says Iraq will not allow US to pressure it into sanctions, blockade",
     "source": "The Jerusalem Post",
     "published_at": "2026-12-09T06:31:41.932154+00:00"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+    "title": "Iran in public shutdown over flu outbreak and gas shortages",
+    "source": "BBC World",
+    "published_at": "2026-12-09T11:31:22.286091+00:00"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+    "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+    "source": "BBC World",
+    "published_at": "2026-12-09T11:31:27.290275+00:00"
+  },
+  {
+    "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+    "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
+    "source": "The Guardian World",
+    "published_at": "2026-12-09T11:31:33.710948+00:00"
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+    "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+    "source": "The Guardian World",
+    "published_at": "2026-12-09T11:31:40.288851+00:00"
+  },
+  {
+    "url": "https://www.france24.com/en/video/20261209-houthis-strike-iconic-saudi-skyscraper-second-hit-in-less-than-a-week",
+    "title": "Houthis strike iconic Saudi skyscraper, second hit in less than a week",
+    "source": "France 24",
+    "published_at": "2026-12-09T11:31:45.030508+00:00"
+  },
+  {
+    "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
+    "title": "Afghanistan launches strikes on Pakistan as conflict intensifies",
+    "source": "France 24",
+    "published_at": "2026-12-09T11:31:51.294255+00:00"
   }
 ]

@@ -1,11 +1,5 @@
 [
   {
-    "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
-    "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-    "source": "BBC World",
-    "published_at": "2026-12-03T16:31:13.749483+00:00"
-  },
-  {
     "url": "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise",
     "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise",
     "source": "The Guardian World",
@@ -1096,5 +1090,41 @@
     "title": "Navi Pillay to receive Nobel Peace Prize at ceremony snubbed by Israel",
     "source": "France 24",
     "published_at": "2026-12-10T11:31:40.131989+00:00"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+    "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+    "source": "BBC World",
+    "published_at": "2026-12-10T16:31:24.527741+00:00"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+    "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+    "source": "BBC World",
+    "published_at": "2026-12-10T16:31:28.837063+00:00"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cm9w92pgq2d7o?at_medium=RSS&at_campaign=rss",
+    "title": "Kabila's rebels ask Burundi to stay out of DR Congo conflict",
+    "source": "BBC Africa",
+    "published_at": "2026-12-10T16:31:33.591559+00:00"
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+    "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+    "source": "The Guardian World",
+    "published_at": "2026-12-10T16:31:39.621539+00:00"
+  },
+  {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb",
+    "title": "Australian court overturns denial of visa for Palestinian woman seeking medical care after Gaza bombing",
+    "source": "The Guardian World",
+    "published_at": "2026-12-10T16:31:43.727121+00:00"
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
+    "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
+    "source": "The Guardian World",
+    "published_at": "2026-12-10T16:31:48.856256+00:00"
   }
 ]

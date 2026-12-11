@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-    "title": "Five killed in explosion at Russian nuclear centre, officials say",
-    "source": "BBC World",
-    "published_at": "2026-12-04T16:31:24.786803+00:00"
-  },
-  {
-    "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
-    "title": "Police hunt for gunman after man shot dead at Sydney pub",
-    "source": "The Guardian World",
-    "published_at": "2026-12-04T16:31:38.440546+00:00"
-  },
-  {
-    "url": "https://www.france24.com/en/middle-east/20261204-hezbollah-vows-to-cut-off-the-hand-of-anyone-targeting-its-weapons-during-anti-govt-protests",
-    "title": "Hezbollah vows to 'cut off the hand' of anyone targeting its weapons during anti-govt protests",
-    "source": "France 24",
-    "published_at": "2026-12-04T16:31:47.617827+00:00"
-  },
-  {
-    "url": "https://www.france24.com/en/europe/20261204-shooting-down-russian-drones-and-missiles-poland-threatens-intervention-in-ukrainian-airspace",
-    "title": "Shooting down Russian drones and missiles: Poland threatens intervention in Ukrainian airspace",
-    "source": "France 24",
-    "published_at": "2026-12-04T16:31:54.483448+00:00"
-  },
-  {
-    "url": "https://www.france24.com/en/video/20261204-us-general-says-500-troops-could-deploy-to-gaza-within-60-days",
-    "title": "US general says 500 troops could deploy to Gaza within 60 days",
-    "source": "France 24",
-    "published_at": "2026-12-04T16:32:02.510907+00:00"
-  },
-  {
-    "url": "https://www.thehindu.com/news/international/canadians-see-indias-economic-potential-but-trust-deficit-lingers/article71778266.ece",
-    "title": "Canadians see India’s economic potential, but trust deficit lingers",
-    "source": "The Hindu International",
-    "published_at": "2026-12-04T16:32:07.678111+00:00"
-  },
-  {
     "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
     "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
     "source": "The Guardian World",
@@ -1150,5 +1114,41 @@
     "title": "Casualty count increases from Iran's drone attack on US base in Kuwait that killed six - report",
     "source": "The Jerusalem Post",
     "published_at": "2026-12-11T16:31:40.547482+00:00"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+    "source": "BBC World",
+    "published_at": "2026-12-11T16:45:59.794775+00:00"
+  },
+  {
+    "url": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu",
+    "title": "Gadi Eisenkot becomes Israel’s prime minister, unseating Benjamin Netanyahu",
+    "source": "France 24",
+    "published_at": "2026-12-11T16:46:03.698706+00:00"
+  },
+  {
+    "url": "https://www.thehindu.com/news/international/iran-announces-second-shutdown-on-december-12-to-face-gas-shortages-flu-spread/article71804365.ece",
+    "title": "Iran announces second shutdown on December 12 to face gas shortages, flu spread",
+    "source": "The Hindu International",
+    "published_at": "2026-12-11T16:46:06.500654+00:00"
+  },
+  {
+    "url": "https://www.al-monitor.com/originals/2026/12/uae-courts-israels-new-government-iran-cheers-region-reacts-netanyahu-exit",
+    "title": "UAE courts Israel’s new government, Iran cheers as region reacts to Netanyahu exit",
+    "source": "Al-Monitor",
+    "published_at": "2026-12-11T16:46:14.113195+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/iran-news/article-917879",
+    "title": "Yemen's Houthis threaten Saudi capital's towers, calls Jeddah port 'legitimate target'",
+    "source": "The Jerusalem Post",
+    "published_at": "2026-12-11T16:46:17.254122+00:00"
+  },
+  {
+    "url": "https://allafrica.com/stories/202612110321.html",
+    "title": "Guinea Bissau: Guinea-Bissau Needs More Than Elections to Break Its Cycle of Instability",
+    "source": "AllAfrica [Africa - independent aggregator]",
+    "published_at": "2026-12-11T16:46:20.389136+00:00"
   }
 ]

@@ -72,8 +72,8 @@ class ContextReviewer:
             self.calls += 1
             try:
                 payload = {
-                    "model": "gpt-5-nano",
-                    "reasoning_effort": "minimal",
+                    "model": "gpt-5.6-luna",
+                    "reasoning_effort": "none",
                     "max_completion_tokens": 512,
                     "response_format": {"type": "json_object"},
                     "messages": [

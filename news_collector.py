@@ -1,3 +1,4 @@
+from editorial_policy import allowed_article
 import json
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -56,22 +57,25 @@ def clean_published_articles():
         json.dump(recent_records, file, ensure_ascii=False, indent=2)
 
 SOURCES = {
-    "BBC World": "https://feeds.bbci.co.uk/news/world/rss.xml",
-    "BBC Africa": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
-    "The Guardian World": "https://www.theguardian.com/world/rss",
-    "France 24": "https://www.france24.com/en/rss",
-    "France 24 Americas": "https://www.france24.com/en/americas/rss",
+    "Jerusalem Post - Iran": "https://www.jpost.com/rss/rssfeedsiran",
+    "Jerusalem Post - Middle East": "https://www.jpost.com/rss/rssfeedsmiddleeastnews.aspx",
+    "Jerusalem Post - Defense and Tech": "https://www.jpost.com/rss/rssfeeddefense-and-tech",
+    "Jerusalem Post - Terrorism": "https://www.jpost.com/rss/rssfeedsislamicterrorism",
+    "Jerusalem Post - Antisemitism": "https://www.jpost.com/rss/rssfeedsantisemitism",
+    "Jerusalem Post - Energy": "https://www.jpost.com/rss/rssenergyandinfrastructure",
+    "Jerusalem Post - Diplomacy": "https://www.jpost.com/rss/rssfeedspoliticsdiplomacy.aspx",
+    "Jerusalem Post - Ukraine Russia": "https://www.jpost.com/rss/rssukrainerussiawar",
+    "The Kyiv Independent": "https://kyivindependent.com/news-archive/rss/",
+    "Ukrinform": "https://www.ukrinform.net/rss/block-lastnews",
+    "Militarnyi": "https://mil.in.ua/uk/news/feed/",
+    "The Africa Report": "https://www.theafricareport.com/feed/",
+    "Africanews": "https://www.africanews.com/feed/rss",
+    "The Hindu": "https://www.thehindu.com/news/international/feeder/default.rss",
+    "Hindustan Times": "https://www.hindustantimes.com/feeds/rss/world-news/rssfeed.xml",
     "NHK Japan International": "https://www.nhk.or.jp/rss/news/cat6.xml",
-    "The Hindu International": "https://www.thehindu.com/news/international/feeder/default.rss",
-    "Al-Monitor": "https://www.al-monitor.com/rss",
+    "NPR": "https://feeds.npr.org/1004/rss.xml",
     "Radio Free Europe": "https://www.rferl.org/api/zbqiml-vomx-tpeqkmy",
-    "The Jerusalem Post": "https://www.jpost.com/rss/rssfeedsmiddleeastnews.aspx",
-    "China News Service [China mainland - state-affiliated]": "https://www.chinanews.com.cn/rss/world.xml",
-    "Agencia Brasil": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
-    "AllAfrica [Africa - independent aggregator]": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
-    "Foreign Policy [United States - independent specialist]": "https://foreignpolicy.com/feed/",
-    "InSight Crime [Latin America organized crime]": "https://insightcrime.org/feed/",
-    "RNZ Pacific [Pacific regional broadcaster]": "https://www.rnz.co.nz/rss/world.xml",
+    "China News Service [China mainland - state-affiliated]": "https://www.chinanews.com.cn/rss/world.xml"
 }
 
 # Filtro locale, deterministico e senza costi API: richiede segnali contestuali
@@ -177,6 +181,9 @@ def collect_news():
                     or _entry_text(item, "summary")
                     or _entry_text(item, "content"))
                 if not title or not link or link in seen_urls:
+                    continue
+                if not allowed_article({'source': source, 'title': title, 'description': description, 'url': link}):
+                    stats['excluded'] += 1
                     continue
                 included, reason = classify_article(title, description)
                 print(f"Filtro tematico: {'INCLUSO' if included else 'ESCLUSO'} - {title} - {reason}")

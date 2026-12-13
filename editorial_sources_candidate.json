@@ -1,0 +1,49 @@
+{
+  "status": "candidate_only",
+  "policy": {
+    "israel_mentions": "approved_israel_sources_only",
+    "haaretz": "excluded",
+    "production_activation": false
+  },
+  "sources": {
+    "israel": [
+      "Israel Hayom",
+      "Arutz Sheva – Israel National News",
+      "The Jerusalem Post",
+      "JNS – Jewish News Syndicate",
+      "Channel 14",
+      "IDF",
+      "Ministero degli Esteri israeliano",
+      "Ufficio del Primo Ministro"
+    ],
+    "ukraine": [
+      "Ukrinform",
+      "The Kyiv Independent",
+      "Kyiv Post",
+      "Ukrainska Pravda",
+      "Interfax-Ukraine",
+      "RBC-Ukraine",
+      "Militarnyi",
+      "Defense Express",
+      "Ministero della Difesa ucraino",
+      "Stato maggiore delle Forze armate ucraine",
+      "HUR",
+      "Ministero degli Esteri ucraino"
+    ],
+    "africa": [
+      "Premium Times",
+      "Daily Maverick",
+      "The EastAfrican",
+      "The Africa Report",
+      "Africanews"
+    ],
+    "india": [
+      "The Hindu",
+      "The Indian Express",
+      "Hindustan Times",
+      "WION",
+      "The Economic Times"
+    ]
+  },
+  "verification": "All endpoints pending independent verification; no production imports."
+}

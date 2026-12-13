@@ -27,6 +27,10 @@ def probe(entry):
         items = [x for x in root.iter() if x.tag.rsplit("}",1)[-1] in ("item","entry")]
         dated = 0
         usable = 0
+        today = 0
+        eligible_today = 0
+        rome = ZoneInfo('Europe/Rome')
+        current_day = datetime.now(rome).date()
         for item in items:
             fields = {x.tag.rsplit("}",1)[-1]: x for x in item}
             date = next((fields[k].text for k in ("pubDate","published","updated","date") if k in fields and fields[k].text), None)
@@ -40,9 +44,14 @@ def probe(entry):
                 if parsed.tzinfo is None:
                     continue
                 dated += 1
+                current = parsed.astimezone(rome).date() == current_day
+                today += int(current)
                 link = fields.get("link")
                 if link is not None and (link.get("href") or link.text) and fields.get("title") is not None and fields["title"].text:
                     usable += 1
+                    description = next((''.join(fields[k].itertext()) for k in ('description','summary','content') if k in fields), '')
+                    if current and allowed_article({'source':name,'title':fields['title'].text,'description':description,'url':link.get('href') or link.text}):
+                        eligible_today += 1
             except (ValueError, TypeError, OverflowError):
                 continue
         result.update(entries=len(items), dated=dated, usable=usable, verified=usable>0,today=today,eligible_today=eligible_today)
@@ -59,6 +68,8 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(probe, entries.items()))
     print(json.dumps(results, ensure_ascii=False, indent=2))
+    if not all(r['verified'] for r in results):
+        raise SystemExit(1)
 
 if __name__ == "__main__":
     main()

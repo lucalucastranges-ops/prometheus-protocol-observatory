@@ -145,9 +145,10 @@ def send_telegram_message(message):
 def article_group(article):
     text = (article.get("title", "") + " " + article.get("description", "")).casefold()
     conflict = any(x in text for x in ("war", "armed conflict", "military", "missile", "drone", "airstrike", "ceasefire", "battle", "front", "invasion", "troops", "guerra", "conflitto", "attacco", "insurgent", "militant"))
-    if conflict and any(x in text for x in ("ukraine", "ukrain", "russia", "russian", "moscow", "donbas")):
+    conflict = conflict or any(x in text for x in ("军事", "軍事", "导弹", "ミサイル", "空袭", "空爆", "武装冲突", "ракет", "військ", "военн", "збройн", "обстріл", "обстрел"))
+    if conflict and any(x in text for x in ("україн", "украин", "росі", "росси", "乌克兰", "俄罗斯", "ウクライナ", "ロシア", "ukraine", "ukrain", "russia", "russian", "moscow", "donbas")):
         return "russia_ukraine"
-    if conflict and any(x in text for x in ("israel", "gaza", "palest", "hamas", "hezbollah", "lebanon", "syria", "yemen", "iran", "iraq", "west bank")):
+    if conflict and any(x in text for x in ("以色列", "伊朗", "加沙", "イスラエル", "イラン", "ガザ", "ізраїл", "израил", "іран", "иран", "israel", "gaza", "palest", "hamas", "hezbollah", "lebanon", "syria", "yemen", "iran", "iraq", "west bank")):
         return "middle_east"
     return "rest_of_world"
 

@@ -7,6 +7,8 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from datetime import datetime
+from zoneinfo import ZoneInfo
+from editorial_policy import allowed_article
 
 def probe(entry):
     name, url = entry
@@ -43,7 +45,7 @@ def probe(entry):
                     usable += 1
             except (ValueError, TypeError, OverflowError):
                 continue
-        result.update(entries=len(items), dated=dated, usable=usable, verified=usable>0)
+        result.update(entries=len(items), dated=dated, usable=usable, verified=usable>0,today=today,eligible_today=eligible_today)
     except Exception as exc:
         result["error"] = str(exc)
     return result

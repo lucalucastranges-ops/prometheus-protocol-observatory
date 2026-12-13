@@ -18,3 +18,8 @@ jobs:
       - run: python3 audit_candidate_feeds.py candidate_jpost_feeds.json
 
       - run: python3 staging_simulation.py
+      - name: Isolated AI validation
+        if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'staging/editorial-sources-20261213'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python3 staging_ai_check.py

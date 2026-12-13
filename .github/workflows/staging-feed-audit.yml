@@ -16,3 +16,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 audit_candidate_feeds.py candidate_jpost_feeds.json
+
+      - run: python3 staging_simulation.py

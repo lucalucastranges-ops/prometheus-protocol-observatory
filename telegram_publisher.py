@@ -1,3 +1,4 @@
+from editorial_policy import allowed_article
 import json
 import os
 import urllib.request
@@ -227,6 +228,8 @@ def publish_new_articles(input_articles=None):
     candidates = []
     seen_titles = set(known_titles)
     for article in (input_articles if input_articles is not None else collect_news()):
+        if not allowed_article(article):
+            continue
         title_key = _title_key(article.get("title"))
         if article.get("url") in known or article.get("url") in uncertain_sends or not title_key or title_key in seen_titles:
             continue
@@ -248,6 +251,9 @@ def publish_new_articles(input_articles=None):
                 raise ValueError("La risposta AI non contiene il formato strutturato richiesto")
             enriched = dict(article)
             enriched.update(generated)
+            if not allowed_article(enriched):
+                print('Escluso dal filtro editoriale dopo elaborazione AI', flush=True)
+                continue
             if DRY_RUN:
                 published_count += 1
                 cycle_count += 1

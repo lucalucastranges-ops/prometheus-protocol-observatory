@@ -24,14 +24,14 @@
       "Hindustan Times"
     ],
     "china": [
-      "Xinhua"
+      "China News Service"
     ],
     "japan": [
-      "NHK World-Japan"
+      "NHK Japan International"
     ],
     "usa": [
-      "Associated Press"
+      "NPR"
     ]
   },
-  "verification": "Nine sources, sixteen RSS endpoints passed structural audit in run 49092672503. Xinhua, NHK World-Japan and Associated Press pending direct feed verification. Freshness, reuse terms, editorial filters and integration pending. No production imports."
+  "verification": "12 sources, 19 RSS endpoints passed structural audits; latest run 49093118525. Freshness, reuse terms, editorial filters and integration pending. No production imports."
 }

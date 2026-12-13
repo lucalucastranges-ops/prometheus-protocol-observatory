@@ -29,7 +29,14 @@ def local_decision(title, description):
     impact = r"\b(?:supply|prices?|shortage|exports?|imports?|sanctions?|security|disrupt\w*|outage|plant|reactor|pipeline|grid|capacity|production|approvvigionament\w*)\b"
     infra = r"\b(?:ports?|straits?|shipping|cargo|vessels?|cables?|railways?|airports?|telecom\w*)\b"
     disruption = r"\b(?:attacks?|patrols?|harassing|pirates?|blockade|disrupt\w*|sabotage|security|strategic|rerout\w*|seize|targeted)\b"
+    multilingual = (
+        r"武装冲突|导弹袭击|军事演习|空袭|停火协议|武力侵攻|ミサイル攻撃|軍事演習|停戦合意|ракетн\w* удар|повітрян\w* удар|збройн\w* сил|военн\w* учения|ракетн\w* атак",
+        r"恐怖袭击|恐怖攻撃|テロ攻撃|武装叛乱|терористичн\w* напад|террористическ\w* атак",
+        r"能源供应|能源安全|关键矿产|エネルギー供給|エネルギー安全保障|енергетичн\w* безпек|постачання газу|энергетическ\w* безопасност",
+        r"战略基础设施|航运通道|重要インフラ|海上輸送路|стратегічн\w* інфраструктур|стратегическ\w* инфраструктур",
+    )
     groups = [CATEGORIES[i] for i, p in enumerate(strong) if has(p, text)]
+    groups.extend(CATEGORIES[i] for i, p in enumerate(multilingual) if has(p, text))
     if has(actor, text) and has(action, text):
         groups.append(CATEGORIES[0])
     if has(energy, text) and has(impact, text):
@@ -39,7 +46,7 @@ def local_decision(title, description):
     unrelated = has(r"\b(?:athletics|olympic|football|soccer|celebrity|entertainment|recipe|fashion|lifestyle|cancer|championship|basketball|motogp)\b", text)
     # Mixed stories or signals present only in background need semantic review.
     if groups:
-        title_groups = any(has(p, title) for p in strong)
+        title_groups = any(has(p, title) for p in strong + multilingual)
         title_context = ((has(actor, title) and has(action, title))
                          or (has(energy, title) and has(impact, title))
                          or (has(infra, title) and has(disruption, title)))

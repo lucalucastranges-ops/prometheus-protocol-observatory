@@ -15,7 +15,6 @@
       "Militarnyi"
     ],
     "africa": [
-      "Premium Times",
       "The Africa Report",
       "Africanews"
     ],
@@ -33,5 +32,5 @@
       "NPR"
     ]
   },
-  "verification": "12 sources, 19 RSS endpoints passed structural audits; latest run 49093118525. Freshness, reuse terms, editorial filters and integration pending. No production imports."
+  "verification": "11 sources, 18 feeds retained; Premium Times excluded after repeated malformed XML. Revalidation pending."
 }

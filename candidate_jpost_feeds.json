@@ -15,6 +15,7 @@
   "The Hindu": "https://www.thehindu.com/news/international/feeder/default.rss",
   "Hindustan Times": "https://www.hindustantimes.com/feeds/rss/world-news/rssfeed.xml",
   "NHK Japan International": "https://www.nhk.or.jp/rss/news/cat6.xml",
-  "China News Service": "https://www.chinanews.com.cn/rss/world.xml",
-  "NPR": "https://feeds.npr.org/1004/rss.xml"
+  "NPR": "https://feeds.npr.org/1004/rss.xml",
+  "Radio Free Europe": "https://www.rferl.org/api/zbqiml-vomx-tpeqkmy",
+  "China News Service [China mainland - state-affiliated]": "https://www.chinanews.com.cn/rss/world.xml"
 }

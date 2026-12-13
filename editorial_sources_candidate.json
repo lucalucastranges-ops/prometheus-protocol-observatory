@@ -22,7 +22,16 @@
     "india": [
       "The Hindu",
       "Hindustan Times"
+    ],
+    "china": [
+      "Xinhua"
+    ],
+    "japan": [
+      "NHK World-Japan"
+    ],
+    "usa": [
+      "Associated Press"
     ]
   },
-  "verification": "Nine sources, sixteen RSS endpoints passed structural audit in run 49092672503. Five failed candidate endpoints excluded. Freshness, reuse terms, editorial filters and integration pending. No production imports."
+  "verification": "Nine sources, sixteen RSS endpoints passed structural audit in run 49092672503. Xinhua, NHK World-Japan and Associated Press pending direct feed verification. Freshness, reuse terms, editorial filters and integration pending. No production imports."
 }

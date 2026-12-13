@@ -52,7 +52,11 @@ def generate_italian_summary(article):
     for budget in (900,1200):
         payload={"model":OPENAI_MODEL,"input":prompt,"reasoning":{"effort":"minimal"},"text":{"format":{"type":"json_schema","name":"article","strict":True,"schema":schema}},"max_output_tokens":budget}
         request=urllib.request.Request("https://api.openai.com/v1/responses",data=json.dumps(payload).encode(),headers={"Authorization":"Bearer "+OPENAI_API_KEY,"Content-Type":"application/json"},method="POST")
-        with urllib.request.urlopen(request,timeout=60) as response: result=json.load(response)
+        try:
+            with urllib.request.urlopen(request,timeout=60) as response: result=json.load(response)
+        except urllib.error.HTTPError as error:
+            print("OpenAI API: HTTP " + str(error.code) + "; modello=" + OPENAI_MODEL, flush=True)
+            raise
         if any(part.get("type")=="refusal" for out in result.get("output",[]) for part in out.get("content",[])): raise ValueError("OpenAI ha rifiutato la richiesta")
         parts=[part.get("text","") for out in result.get("output",[]) for part in out.get("content",[]) if part.get("type")=="output_text"]
         if result.get("status")=="completed" and parts:
@@ -107,8 +111,12 @@ def send_telegram_message(message):
     api_url = "https://api.telegram.org/bot" + token + "/sendMessage"
     payload = json.dumps({"chat_id": chat_id, "text": message}).encode("utf-8")
     request = urllib.request.Request(api_url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
-    with urllib.request.urlopen(request, timeout=15) as response:
-        result = json.load(response)
+    try:
+        with urllib.request.urlopen(request, timeout=15) as response:
+            result = json.load(response)
+    except urllib.error.HTTPError as error:
+        print("Telegram API: HTTP " + str(error.code), flush=True)
+        raise
     if not result.get("ok"):
         raise RuntimeError("Telegram non ha confermato l'invio.")
     print("Telegram sendMessage confermato: message_id=" + str(result.get("result", {}).get("message_id", "non fornito")), flush=True)
@@ -249,6 +257,8 @@ def publish_new_articles(input_articles=None):
         completed.add(slot)
         state["completed_slots"] = sorted(completed)[-64:]
         save_state(state)
+    if temporary_failures and not published_count and not DRY_RUN:
+        raise RuntimeError("Ciclo fallito: nessuna pubblicazione confermata")
     return cycle_count
 
 if __name__ == "__main__":

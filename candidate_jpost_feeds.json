@@ -7,5 +7,7 @@
   "Jerusalem Post - Energy": "https://www.jpost.com/rss/rssenergyandinfrastructure",
   "Jerusalem Post - Diplomacy": "https://www.jpost.com/rss/rssfeedspoliticsdiplomacy.aspx",
   "Jerusalem Post - Ukraine Russia": "https://www.jpost.com/rss/rssukrainerussiawar",
-  "The Kyiv Independent": "https://kyivindependent.com/news-archive/rss/"
+  "The Kyiv Independent": "https://kyivindependent.com/news-archive/rss/",
+  "Ukrinform": "https://www.ukrinform.net/rss/block-lastnews",
+  "Militarnyi": "https://mil.in.ua/uk/news/feed/"
 }

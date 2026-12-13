@@ -32,11 +32,11 @@ class GenerationRegressions(unittest.TestCase):
             result = publisher.generate_italian_summary(article(1))
         return result, request
 
-    def test_strict_schema_and_minimal_reasoning(self):
+    def test_strict_schema_and_low_reasoning(self):
         result, request = self.generate([response()])
         self.assertEqual(result, GENERATED)
         payload = json.loads(request.call_args.args[0].data)
-        self.assertEqual(payload['reasoning'], {'effort': 'minimal'})
+        self.assertEqual(payload['reasoning'], {"effort": "low"})
         self.assertTrue(payload['text']['format']['strict'])
         self.assertEqual(set(payload['text']['format']['schema']['required']), set(GENERATED))
         self.assertEqual(payload['max_output_tokens'], 900)

@@ -11,10 +11,8 @@
     ],
     "ukraine": [
       "The Kyiv Independent",
-      "Ministero della Difesa ucraino",
-      "Stato maggiore delle Forze armate ucraine",
-      "HUR",
-      "Ministero degli Esteri ucraino"
+      "Ukrinform",
+      "Militarnyi"
     ],
     "africa": [
       "Premium Times",
@@ -31,5 +29,5 @@
       "The Economic Times"
     ]
   },
-  "verification": "Jerusalem Post: eight RSS endpoints passed structural audit in run 49092048991; remaining 15 sources pending. No production imports."
+  "verification": "Jerusalem Post: eight RSS endpoints passed structural audit in run 49092048991; remaining 13 sources pending verification. No production imports."
 }

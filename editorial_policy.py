@@ -17,6 +17,8 @@ def allowed_article(article):
         host = urlsplit(article.get("url", "")).hostname or ""
     except ValueError:
         return False
+    if "haaretz" in source.casefold() or host == "haaretz.com" or host.endswith(".haaretz.com") or host == "haaretz.co.il" or host.endswith(".haaretz.co.il"):
+        return False
     trusted = source == "The Jerusalem Post" or source.startswith("Jerusalem Post - ")
     if trusted:
         return host == "jpost.com" or host.endswith(".jpost.com")

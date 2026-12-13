@@ -55,7 +55,26 @@ def generate_italian_summary(article):
         try:
             with urllib.request.urlopen(request,timeout=60) as response: result=json.load(response)
         except urllib.error.HTTPError as error:
+            try:
+                detail = json.loads(error.read(65536)).get("error", {})
+                for field in ("type", "code", "param"):
+                    value = detail.get(field)
+                    if isinstance(value, str) and len(value) <= 100 and all(c.isalnum() or c in "_-." for c in value):
+                        print("OpenAI error " + field + "=" + value, flush=True)
+            except Exception:
+                pass
             print("OpenAI API: HTTP " + str(error.code) + "; modello=" + OPENAI_MODEL, flush=True)
+            if error.code == 404:
+                try:
+                    models_request = urllib.request.Request("https://api.openai.com/v1/models", headers={"Authorization":"Bearer " + OPENAI_API_KEY})
+                    with urllib.request.urlopen(models_request, timeout=15) as models_response:
+                        models = json.load(models_response).get("data", [])
+                    ids = sorted(m["id"] for m in models if isinstance(m.get("id"), str) and m["id"].startswith("gpt-"))
+                    print("OpenAI modelli GPT accessibili: " + ", ".join(ids), flush=True)
+                except urllib.error.HTTPError as models_error:
+                    print("OpenAI elenco modelli: HTTP " + str(models_error.code), flush=True)
+                except Exception:
+                    print("OpenAI elenco modelli: verifica non riuscita", flush=True)
             raise
         if any(part.get("type")=="refusal" for out in result.get("output",[]) for part in out.get("content",[])): raise ValueError("OpenAI ha rifiutato la richiesta")
         parts=[part.get("text","") for out in result.get("output",[]) for part in out.get("content",[]) if part.get("type")=="output_text"]

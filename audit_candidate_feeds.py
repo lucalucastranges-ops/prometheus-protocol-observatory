@@ -10,7 +10,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from editorial_policy import allowed_article
 
-def probe(entry):
+def _probe_once(entry):
     name, url = entry
     result = {"source": name, "url": url, "verified": False}
     try:
@@ -57,6 +57,14 @@ def probe(entry):
         result.update(entries=len(items), dated=dated, usable=usable, verified=usable>0,today=today,eligible_today=eligible_today)
     except Exception as exc:
         result["error"] = str(exc)
+    return result
+
+def probe(entry):
+    result = _probe_once(entry)
+    if not result["verified"]:
+        first_error = result.get("error", "no usable entries")
+        result = _probe_once(entry)
+        result["first_attempt_error"] = first_error
     return result
 
 def main():

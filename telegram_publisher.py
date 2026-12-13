@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 ARCHIVE_FILE = "published_articles.json"
 DRY_RUN = os.environ.get("DRY_RUN", "false").lower() == "true"
 OPENAI_API_KEY = os.environ.get("OPENAI_API_KEY")
-OPENAI_MODEL = os.environ.get("OPENAI_MODEL", "gpt-5-mini")
+OPENAI_MODEL = os.environ.get("OPENAI_MODEL", "gpt-5.6-luna")
 TELEGRAM_MESSAGE_LIMIT = 4096
 PUBLISH_SOURCE = os.environ.get("PUBLISH_SOURCE", "").strip()
 try:
@@ -50,7 +50,7 @@ def generate_italian_summary(article):
     prompt = "Redigi in italiano un oggetto JSON con title_it, summary_it e strategic_relevance, basato solo sui fatti forniti. Titolo: " + title + ". Descrizione: " + description
     schema={"type":"object","properties":{"title_it":{"type":"string"},"summary_it":{"type":"string"},"strategic_relevance":{"type":"string"}},"required":["title_it","summary_it","strategic_relevance"],"additionalProperties":False}
     for budget in (900,1200):
-        payload={"model":OPENAI_MODEL,"input":prompt,"reasoning":{"effort":"minimal"},"text":{"format":{"type":"json_schema","name":"article","strict":True,"schema":schema}},"max_output_tokens":budget}
+        payload={"model":OPENAI_MODEL,"input":prompt,"reasoning":{"effort":"low"},"text":{"format":{"type":"json_schema","name":"article","strict":True,"schema":schema}},"max_output_tokens":budget}
         request=urllib.request.Request("https://api.openai.com/v1/responses",data=json.dumps(payload).encode(),headers={"Authorization":"Bearer "+OPENAI_API_KEY,"Content-Type":"application/json"},method="POST")
         try:
             with urllib.request.urlopen(request,timeout=60) as response: result=json.load(response)

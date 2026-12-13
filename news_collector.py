@@ -68,7 +68,6 @@ SOURCES = {
     "The Kyiv Independent": "https://kyivindependent.com/news-archive/rss/",
     "Ukrinform": "https://www.ukrinform.net/rss/block-lastnews",
     "Militarnyi": "https://mil.in.ua/uk/news/feed/",
-    "Premium Times": "https://www.premiumtimesng.com/feed",
     "The Africa Report": "https://www.theafricareport.com/feed/",
     "Africanews": "https://www.africanews.com/feed/rss",
     "The Hindu": "https://www.thehindu.com/news/international/feeder/default.rss",

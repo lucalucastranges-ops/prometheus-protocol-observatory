@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://www.jpost.com/diaspora/antisemitism/article-918083",
-    "title": "Bondi survivors recall trauma of Australia's deadliest terrorist attack one year on",
-    "source": "Jerusalem Post - Antisemitism",
-    "published_at": "2026-12-14T06:31:13.278337+00:00"
-  },
-  {
-    "url": "https://kyivindependent.com/large-fire-reported-in-russias-taganrog-amid-ukrainian-drone-attack/",
-    "title": "Large fire reported in Russia's Taganrog amid Ukrainian drone attack",
-    "source": "The Kyiv Independent",
-    "published_at": "2026-12-14T06:31:16.782503+00:00"
-  },
-  {
-    "url": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
-    "title": "Iran's IRGC says it targeted U.S. drone communication centre in Kuwait",
-    "source": "The Hindu",
-    "published_at": "2026-12-14T06:31:21.927290+00:00"
-  },
-  {
-    "url": "https://www.hindustantimes.com/world-news/iran-wont-bow-to-us-sanctions-blockade-says-foreign-minister-abbas-araghchi-101797228070169.html",
-    "title": "Iran won't bow to US sanctions, blockade, says foreign minister Abbas Araghchi",
-    "source": "Hindustan Times",
-    "published_at": "2026-12-14T06:31:24.446492+00:00"
-  },
-  {
     "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748269.shtml",
     "title": "胡塞武装称沙特主导联军空袭也门一医院 致6死9伤",
     "source": "China News Service [China mainland - state-affiliated]",
@@ -1030,5 +1006,35 @@
     "title": "Saudi-led coalition says Houthi drone struck gas company in Red Sea city of Jeddah",
     "source": "Jerusalem Post - Middle East",
     "published_at": "2026-12-20T21:31:33.522071+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/iran-news/article-918829",
+    "title": "Iran imported gold at start of conflict in preparation for weathering economic blockade - report",
+    "source": "Jerusalem Post - Iran",
+    "published_at": "2026-12-21T06:31:32.080199+00:00"
+  },
+  {
+    "url": "https://kyivindependent.com/drone-attacks-reported-across-southern-russia-krasnodar-advises-children-to-stay-home-from-school/",
+    "title": "Drone attacks reported across southern Russia, Krasnodar advises children to stay home from school",
+    "source": "The Kyiv Independent",
+    "published_at": "2026-12-21T06:31:35.229702+00:00"
+  },
+  {
+    "url": "https://www.thehindu.com/news/national/21-indian-seafarers-safe-after-drone-attack-on-tanker-off-iraq/article71839974.ece",
+    "title": "Centre says 21 Indian seafarers safe after drone attack on tanker off Iraq",
+    "source": "The Hindu",
+    "published_at": "2026-12-21T06:31:38.311010+00:00"
+  },
+  {
+    "url": "https://www.hindustantimes.com/world-news/hezbollah-holds-biggest-anti-government-rally-in-weeks-as-lebanon-tensions-escalate-101797812376854.html",
+    "title": "Hezbollah holds biggest anti-government rally in weeks as Lebanon tensions escalate",
+    "source": "Hindustan Times",
+    "published_at": "2026-12-21T06:31:41.613051+00:00"
+  },
+  {
+    "url": "https://www.ukrinform.net/rubric-society/4197215-estonian-fm-russias-destruction-of-ukraines-cultural-heritage-is-a-loss-for-all-europe.html",
+    "title": "Estonian FM: Russia’s destruction of Ukraine’s cultural heritage is a loss for all Europe",
+    "source": "Ukrinform",
+    "published_at": "2026-12-21T06:31:44.255887+00:00"
   }
 ]

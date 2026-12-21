@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://www.jpost.com/business-and-innovation/energy-and-infrastructure/article-918101",
-    "title": "New Syria agreement may see US, Saudi companies enter country's oil, gas sector",
-    "source": "Jerusalem Post - Energy",
-    "published_at": "2026-12-14T11:31:15.128615+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918119",
-    "title": "‘A punch to the gut’: Hostage’s mother condemns Eisenkot’s security pick",
-    "source": "Jerusalem Post - Diplomacy",
-    "published_at": "2026-12-14T11:31:18.037388+00:00"
-  },
-  {
     "url": "https://kyivindependent.com/uk-sanctions-russian-fsb-linked-cyber-unit-over-attacks-on-its-energy-sector/",
     "title": "UK sanctions Russian FSB cyber unit over attacks on its energy sector",
     "source": "The Kyiv Independent",
@@ -1024,5 +1012,41 @@
     "title": "Estonian FM: Russia’s destruction of Ukraine’s cultural heritage is a loss for all Europe",
     "source": "Ukrinform",
     "published_at": "2026-12-21T06:31:44.255887+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/iran-news/article-918840",
+    "title": "Tehran announces third government shutdown this month as Iran struggles to conserve fuel",
+    "source": "Jerusalem Post - Iran",
+    "published_at": "2026-12-21T11:31:25.547375+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/article-918870",
+    "title": "After years of war and Iran-backed militia abuses, Iraq seeks to return displaced families",
+    "source": "Jerusalem Post - Middle East",
+    "published_at": "2026-12-21T11:31:29.783133+00:00"
+  },
+  {
+    "url": "https://kyivindependent.com/russia-to-transport-passengers-to-occupied-crimea-by-ferry-following-ukrainian-attack-on-crimean-bridge/",
+    "title": "Russia to transport passengers to occupied Crimea by ferry following Ukrainian attack on Crimean Bridge",
+    "source": "The Kyiv Independent",
+    "published_at": "2026-12-21T11:31:32.528117+00:00"
+  },
+  {
+    "url": "http://www.africanews.com/2026/12/21/france-reopens-its-consulate-in-libyas-benghazi-after-42-years/",
+    "title": "France reopens its consulate in Libya's Benghazi after 42 years",
+    "source": "Africanews",
+    "published_at": "2026-12-21T11:31:35.515136+00:00"
+  },
+  {
+    "url": "https://www.hindustantimes.com/world-news/us-news/how-china-could-retaliate-against-us-over-incoming-ai-chip-restrictions-101797848670202.html",
+    "title": "How China could retaliate against US over incoming AI chip restrictions",
+    "source": "Hindustan Times",
+    "published_at": "2026-12-21T11:31:39.164441+00:00"
+  },
+  {
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+    "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+    "source": "NPR",
+    "published_at": "2026-12-21T11:31:43.308666+00:00"
   }
 ]

@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://www.jpost.com/diaspora/antisemitism/article-918191",
-    "title": "Hind Rajab Foundation files complaint against IDF soldier in Vietnam for actions in Gaza Strip",
-    "source": "Jerusalem Post - Antisemitism",
-    "published_at": "2026-12-14T21:31:10.879245+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/diaspora/antisemitism/article-918138",
-    "title": "Young Israelis attending Tomorrowland festival in Thailand targeted with ‘genocide’ complaints",
-    "source": "Jerusalem Post - Antisemitism",
-    "published_at": "2026-12-14T21:31:13.740055+00:00"
-  },
-  {
     "url": "https://kyivindependent.com/ukraine-war-latest-russia-confirms-ceasefire-for-christmas-new-year-holidays/",
     "title": "Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays",
     "source": "The Kyiv Independent",
@@ -1024,5 +1012,41 @@
     "title": "Poland foils Russian plot to set fire to tires destined for Ukrainian military vehicles",
     "source": "The Kyiv Independent",
     "published_at": "2026-12-21T16:31:39.140818+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/iran-news/article-918926",
+    "title": "Iran's economic crisis could destabilize regime, trigger renewed conflict, expert warns",
+    "source": "Jerusalem Post - Iran",
+    "published_at": "2026-12-21T21:31:21.432551+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/article-918909",
+    "title": "US targeted car in southern Iraq where several people were killed, US official tells 'Post'",
+    "source": "Jerusalem Post - Middle East",
+    "published_at": "2026-12-21T21:31:24.832065+00:00"
+  },
+  {
+    "url": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/",
+    "title": "Zelensky approves new long-range strikes against Russia",
+    "source": "The Kyiv Independent",
+    "published_at": "2026-12-21T21:31:28.360754+00:00"
+  },
+  {
+    "url": "https://kyivindependent.com/zelensky-pledges-to-bolster-air-defenses-in-zaporizhzhia-amid-intensifying-russian-strikes/",
+    "title": "Zelensky pledges to bolster air defenses in Zaporizhzhia as new wave of Russian attacks hits city",
+    "source": "The Kyiv Independent",
+    "published_at": "2026-12-21T21:31:31.123637+00:00"
+  },
+  {
+    "url": "http://www.africanews.com/2026/12/21/libyas-haftar-steps-aside-for-son-who-chief-urges-ebola-ceasefire/",
+    "title": "Libya's Haftar steps aside for son, WHO chief urges ebola ceasefire [Africanews Today]",
+    "source": "Africanews",
+    "published_at": "2026-12-21T21:31:34.821951+00:00"
+  },
+  {
+    "url": "https://www.hindustantimes.com/world-news/us-news/kataeb-hezbollah-commander-3-iranians-killed-in-iraq-drone-strike-sources-101797884054687.html",
+    "title": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike: sources",
+    "source": "Hindustan Times",
+    "published_at": "2026-12-21T21:31:37.920821+00:00"
   }
 ]

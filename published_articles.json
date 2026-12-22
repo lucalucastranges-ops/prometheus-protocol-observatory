@@ -1,11 +1,5 @@
 [
   {
-    "url": "https://www.jpost.com/middle-east/article-918214",
-    "title": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
-    "source": "Jerusalem Post - Middle East",
-    "published_at": "2026-12-15T06:31:12.367221+00:00"
-  },
-  {
     "url": "https://kyivindependent.com/court-sentences-man-to-15-years-in-prison-for-coordinating-russian-strikes-on-energy-infrastructure-in-kyiv/",
     "title": "Court sentences man to 15 years in prison for coordinating Russian strikes on energy infrastructure in Kyiv",
     "source": "The Kyiv Independent",
@@ -1024,5 +1018,41 @@
     "title": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike: sources",
     "source": "Hindustan Times",
     "published_at": "2026-12-21T21:31:37.920821+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/iran-news/article-918937",
+    "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+    "source": "Jerusalem Post - Iran",
+    "published_at": "2026-12-22T06:31:22.090416+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/article-918945",
+    "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+    "source": "Jerusalem Post - Middle East",
+    "published_at": "2026-12-22T06:31:25.257818+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918950",
+    "title": "Gaza strikes, Iran threat at forefront as Eisenkot departs for first meeting with Trump",
+    "source": "Jerusalem Post - Diplomacy",
+    "published_at": "2026-12-22T06:31:27.759108+00:00"
+  },
+  {
+    "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-700-473-troops-in-ukraine-since-feb-24-2022/",
+    "title": "General Staff: Russia has lost 1,700,473 troops in Ukraine since Feb. 24, 2022",
+    "source": "The Kyiv Independent",
+    "published_at": "2026-12-22T06:31:30.211863+00:00"
+  },
+  {
+    "url": "https://www.ukrinform.net/rubric-ato/4197678-zelensky-says-russian-strikes-have-damaged-more-than-half-of-highrise-buildings-in-zaporizhzhia.html",
+    "title": "Zelensky says Russian strikes have damaged more than half of high-rise buildings in Zaporizhzhia",
+    "source": "Ukrinform",
+    "published_at": "2026-12-22T06:31:32.434626+00:00"
+  },
+  {
+    "url": "https://www.ukrinform.net/rubric-economy/4197368-germany-to-acquire-50-stake-in-leopard-tank-maker-knds.html",
+    "title": "Germany to acquire 50% stake in Leopard tank maker KNDS",
+    "source": "Ukrinform",
+    "published_at": "2026-12-22T06:31:35.248306+00:00"
   }
 ]

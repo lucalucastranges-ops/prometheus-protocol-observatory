@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://www.jpost.com/middle-east/iran-news/article-918364",
-    "title": "Iran announces operations to break US naval blockade, Rezaei threatens American warships",
-    "source": "Jerusalem Post - Iran",
-    "published_at": "2026-12-16T11:31:17.850778+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/middle-east/article-918376",
-    "title": "Israel could profit from Saudi Arabi's F-35 deal, despite military edge fears - analysis",
-    "source": "Jerusalem Post - Middle East",
-    "published_at": "2026-12-16T11:31:20.720961+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/diaspora/antisemitism/article-918366",
-    "title": "Iraqi man goes on trial in Sweden over Iran-linked plot to attack European synagogues",
-    "source": "Jerusalem Post - Antisemitism",
-    "published_at": "2026-12-16T11:31:23.666273+00:00"
-  },
-  {
     "url": "https://kyivindependent.com/zelensky-arrives-in-paris-to-meet-macron-after-g20-summit/",
     "title": "Zelensky arrives in Paris to meet Macron after G20 summit",
     "source": "The Kyiv Independent",
@@ -1030,5 +1012,41 @@
     "title": "At least 12 killed in Pakistani airstrikes on civilian homes in Afghanistan",
     "source": "The Hindu",
     "published_at": "2026-12-23T06:31:38.965647+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/iran-news/article-919118",
+    "title": "Iraq taps Iran-allied militia chief to help halt escalating strikes on oil tankers - analysis",
+    "source": "Jerusalem Post - Iran",
+    "published_at": "2026-12-23T11:31:31.287938+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/article-919092",
+    "title": "Pakistani airstrike in Afghanistan kills a dozen people, Taliban says civilians killed",
+    "source": "Jerusalem Post - Middle East",
+    "published_at": "2026-12-23T11:31:34.747271+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/article-919089",
+    "title": "Hezbollah blocks roads across Lebanon in widest protest yet against arms crackdown",
+    "source": "Jerusalem Post - Middle East",
+    "published_at": "2026-12-23T11:31:37.379009+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/diaspora/antisemitism/article-919127",
+    "title": "California prosecutors drop charges against pro-Palestinian campus protesters",
+    "source": "Jerusalem Post - Antisemitism",
+    "published_at": "2026-12-23T11:31:40.432231+00:00"
+  },
+  {
+    "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-702-011-troops-in-ukraine-since-feb-24-2022/",
+    "title": "General Staff: Russia has lost 1,702,011 troops in Ukraine since Feb. 24, 2022",
+    "source": "The Kyiv Independent",
+    "published_at": "2026-12-23T11:31:43.025847+00:00"
+  },
+  {
+    "url": "https://www.thehindu.com/news/international/captured-convicted-and-assassinated-2026-a-year-of-turmoil-for-world-leaders/article71840274.ece",
+    "title": "Captured, convicted, and assassinated: 2026 — a year of turmoil for world leaders",
+    "source": "The Hindu",
+    "published_at": "2026-12-23T11:31:45.545340+00:00"
   }
 ]

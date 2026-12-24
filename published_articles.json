@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://www.jpost.com/middle-east/iran-news/article-918527",
-    "title": "Hamas still receives Iranian funds, official confirms as Tehran looks to Arab states to pick up tab",
-    "source": "Jerusalem Post - Iran",
-    "published_at": "2026-12-17T11:31:16.599057+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/defense-and-tech/article-918497",
-    "title": "Israel expands defense exports licenses to Ukraine as demand for military tech grows - exclusive",
-    "source": "Jerusalem Post - Defense and Tech",
-    "published_at": "2026-12-17T11:31:20.854754+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/israel-news/article-918516",
-    "title": "Netanyahu condemns racist attacks on Arab Israelis for first time, calls on supporters to protest",
-    "source": "Jerusalem Post - Diplomacy",
-    "published_at": "2026-12-17T11:31:24.632175+00:00"
-  },
-  {
     "url": "https://www.theafricareport.com/439825/from-bayelsa-to-westminster-why-nigerias-political-feuds-keep-ending-in-london/",
     "title": "From Bayelsa to Westminster: Why Nigeria’s political feuds keep ending in London",
     "source": "The Africa Report",
@@ -1030,5 +1012,41 @@
     "title": "Afghanistan carries out retaliatory airstrikes at intelligence facility, ISI site in Pakistan",
     "source": "Hindustan Times",
     "published_at": "2026-12-24T06:31:46.990651+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/article-919235",
+    "title": "Liberman orders seizure of over $6m. in digital assets linked to IRGC, Hezbollah, Hamas",
+    "source": "Jerusalem Post - Middle East",
+    "published_at": "2026-12-24T11:31:32.534996+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/article-919214",
+    "title": "Iran greenlit Hezbollah protests in Lebanon, pledged support against Israeli intervention - report",
+    "source": "Jerusalem Post - Middle East",
+    "published_at": "2026-12-24T11:31:36.313302+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/defense-and-tech/article-919223",
+    "title": "IDF overhauls armored vehicle maintenance network following lessons from war",
+    "source": "Jerusalem Post - Defense and Tech",
+    "published_at": "2026-12-24T11:31:40.141181+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919234",
+    "title": "Analysts, ambassadors decode Trump's warm welcome for Gadi Eisenkot, Gaza assurances - analysis",
+    "source": "Jerusalem Post - Diplomacy",
+    "published_at": "2026-12-24T11:31:43.082174+00:00"
+  },
+  {
+    "url": "https://kyivindependent.com/unique-opportunity-europe-wants-christmas-ceasefire-in-ukraine-to-last-beyond-holidays/",
+    "title": "'Unique opportunity' — Europe wants Christmas ceasefire in Ukraine to last beyond holidays",
+    "source": "The Kyiv Independent",
+    "published_at": "2026-12-24T11:31:45.724972+00:00"
+  },
+  {
+    "url": "https://www.thehindu.com/news/international/captured-convicted-and-assassinated-2026-a-year-of-turmoil-for-world-leaders-part-2/article71848044.ece",
+    "title": "Arrests, warrants and trials: World leaders fighting legal battles in 2026 | Part 2",
+    "source": "The Hindu",
+    "published_at": "2026-12-24T11:31:48.975113+00:00"
   }
 ]

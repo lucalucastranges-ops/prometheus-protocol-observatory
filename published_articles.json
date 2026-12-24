@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://www.jpost.com/middle-east/article-918474",
-    "title": "Saudi Arabia says Houthi attack on Jazan power plant caused no casualties",
-    "source": "Jerusalem Post - Middle East",
-    "published_at": "2026-12-17T06:31:12.775093+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/international/article-918477",
-    "title": "US Air Force puts Sentinel nuclear missile cost at up to $185 billion",
-    "source": "Jerusalem Post - Defense and Tech",
-    "published_at": "2026-12-17T06:31:15.697112+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918482",
-    "title": "'I am ready': Ayelet Shaked named Israel's first female Defense Ministry director-general",
-    "source": "Jerusalem Post - Diplomacy",
-    "published_at": "2026-12-17T06:31:18.100361+00:00"
-  },
-  {
     "url": "https://www.jpost.com/defense-and-tech/article-918485",
     "title": "Ukraine’s game changer: Rapid decision-making, breaking records on the battlefield - opinion",
     "source": "Jerusalem Post - Ukraine Russia",
@@ -1030,5 +1012,41 @@
     "title": "Turkey, Saudi Arabia seek joint production of fighter jets and drones",
     "source": "The Hindu",
     "published_at": "2026-12-23T21:31:41.971115+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/iran-news/article-919199",
+    "title": "Iran claims all four killed in reported US strike in Iraq were Iranians targeted for nationality",
+    "source": "Jerusalem Post - Iran",
+    "published_at": "2026-12-24T06:31:27.681581+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/israel-news/article-919201",
+    "title": "Israeli company wins $60m. NATO deal for surveillance aircraft that double as VIP transports",
+    "source": "Jerusalem Post - Defense and Tech",
+    "published_at": "2026-12-24T06:31:31.541114+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919198",
+    "title": "Russia-Ukraine Christmas ceasefire begins after deadly strikes kill at least 20",
+    "source": "Jerusalem Post - Ukraine Russia",
+    "published_at": "2026-12-24T06:31:35.604938+00:00"
+  },
+  {
+    "url": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+    "title": "U.S., China agree to extend their trade truce for 6 months until July",
+    "source": "The Hindu",
+    "published_at": "2026-12-24T06:31:38.889976+00:00"
+  },
+  {
+    "url": "https://www.hindustantimes.com/world-news/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents-101798091688987.html",
+    "title": "Data breach at South Korean power corp leads to leak of classified military documents",
+    "source": "Hindustan Times",
+    "published_at": "2026-12-24T06:31:41.764966+00:00"
+  },
+  {
+    "url": "https://www.hindustantimes.com/world-news/afghanistan-strikes-pakistan-isi-facility-retaliation-waziristan-airstrike-death-toll-tensions-reko-diq-mine-101798075335271.html",
+    "title": "Afghanistan carries out retaliatory airstrikes at intelligence facility, ISI site in Pakistan",
+    "source": "Hindustan Times",
+    "published_at": "2026-12-24T06:31:46.990651+00:00"
   }
 ]

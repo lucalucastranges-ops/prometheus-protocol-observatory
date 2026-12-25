@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://www.jpost.com/diaspora/antisemitism/article-918668",
-    "title": "Bondi Beach probe exposes extent of Ali Khamenei's Iran targeting Australia's Jews prior to attack",
-    "source": "Jerusalem Post - Antisemitism",
-    "published_at": "2026-12-18T21:31:15.682408+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918659",
-    "title": "Eisenkot calls IDF Israel's lone 'insurance policy' in first PM address to military's Gaza Division",
-    "source": "Jerusalem Post - Diplomacy",
-    "published_at": "2026-12-18T21:31:19.254455+00:00"
-  },
-  {
     "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/",
     "title": "Ukraine reportedly strikes Russia's Ilsky oil refinery",
     "source": "The Kyiv Independent",
@@ -1030,5 +1018,41 @@
     "title": "Sudan's military says RSF crossed border from Ethiopia, fighting continues",
     "source": "The Hindu",
     "published_at": "2026-12-25T16:31:30.410047+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/article-919365",
+    "title": "Houthis say Saudi attack on Yemen's Ras Isa port killed two, vessel struck off Saudi Arabia",
+    "source": "Jerusalem Post - Middle East",
+    "published_at": "2026-12-25T21:31:27.705510+00:00"
+  },
+  {
+    "url": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/",
+    "title": "Russian drone attacks kill 1, injure at least 5 despite ceasefire, officials say",
+    "source": "The Kyiv Independent",
+    "published_at": "2026-12-25T21:31:30.505776+00:00"
+  },
+  {
+    "url": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
+    "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+    "source": "Africanews",
+    "published_at": "2026-12-25T21:31:33.308510+00:00"
+  },
+  {
+    "url": "http://www.africanews.com/2026/12/25/important-milestone-libyas-tripoli-airport-reopens-after-12-years/",
+    "title": "'Important milestone': Libya's Tripoli airport reopens after 12 years",
+    "source": "Africanews",
+    "published_at": "2026-12-25T21:31:35.461467+00:00"
+  },
+  {
+    "url": "https://www.hindustantimes.com/world-news/us-news/iranbacked-kataeb-hezbollah-claims-kuwait-drone-attack-amid-escalating-us-iraq-tensions-101798232365663.html",
+    "title": "Iran-backed Kataeb Hezbollah claims Kuwait drone attack amid escalating US-Iraq tensions",
+    "source": "Hindustan Times",
+    "published_at": "2026-12-25T21:31:37.681134+00:00"
+  },
+  {
+    "url": "https://www.ukrinform.net/rubric-vidbudova/4198987-russian-attacks-damage-over-200-apartment-buildings-in-zaporizhzhia-in-one-week-pm-koretsky.html",
+    "title": "Russian attacks damage over 200 apartment buildings in Zaporizhzhia in one week – PM Koretsky",
+    "source": "Ukrinform",
+    "published_at": "2026-12-25T21:31:39.878670+00:00"
   }
 ]

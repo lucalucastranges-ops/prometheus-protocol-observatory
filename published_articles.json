@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://www.jpost.com/middle-east/iran-news/article-919014",
-    "title": "Iranians see third shutdown this month as country struggles with gas shortages",
-    "source": "Jerusalem Post - Iran",
-    "published_at": "2026-12-22T16:31:23.360345+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/middle-east/iran-news/article-919011",
-    "title": "Iranian chemical chief killed in car bombing amid growing indications, accusations of Mossad role",
-    "source": "Jerusalem Post - Iran",
-    "published_at": "2026-12-22T16:31:27.193160+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/middle-east/article-919027",
-    "title": "At least four oil tankers hit off Iraq, UAE as attacks on Gulf shipping escalate",
-    "source": "Jerusalem Post - Middle East",
-    "published_at": "2026-12-22T16:31:30.987666+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/diaspora/antisemitism/article-919033",
-    "title": "UK man pleads guilty to stirring up racial hatred with antisemitic, racist posts on X",
-    "source": "Jerusalem Post - Antisemitism",
-    "published_at": "2026-12-22T16:31:34.616078+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918985",
-    "title": "Former judges call for Eisenkot to act against wave of racism, incitement against Arabs",
-    "source": "Jerusalem Post - Diplomacy",
-    "published_at": "2026-12-22T16:31:37.993163+00:00"
-  },
-  {
-    "url": "https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/",
-    "title": "Ukraine strikes 2 bridges linking Crimea to Russian-occupied part of Kherson Oblast, military confirms",
-    "source": "The Kyiv Independent",
-    "published_at": "2026-12-22T16:31:41.042521+00:00"
-  },
-  {
     "url": "https://www.jpost.com/middle-east/article-919024",
     "title": "Iraq vows to prevent attacks on neighboring countries after US strike kills IRGC commanders",
     "source": "Jerusalem Post - Middle East",
@@ -1006,5 +970,41 @@
     "title": "U.S. strikes Cuba: From India to France, how the world has reacted to American attack",
     "source": "The Hindu",
     "published_at": "2026-12-29T11:31:30.161029+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/iran-news/article-919716",
+    "title": "Crown Prince Pahlavi calls for strikes, civil disobedience in Iran on anniversary of Jan. massacres",
+    "source": "Jerusalem Post - Iran",
+    "published_at": "2026-12-29T16:43:53.752439+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/article-919713",
+    "title": "Iran boosts arms, cash to Iraq's Kataib Hezbollah as terror proxy faces government pressure",
+    "source": "Jerusalem Post - Middle East",
+    "published_at": "2026-12-29T16:43:57.241765+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919658",
+    "title": "Bennett submits bill to declare Qatar 'enemy state' of Israel, accuses Doha of funding terrorism",
+    "source": "Jerusalem Post - Diplomacy",
+    "published_at": "2026-12-29T16:44:00.035983+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919708",
+    "title": "Russia, Ukraine to exchange final 1,400 POWs in Belarus as part of 3,400-prisoner release deal",
+    "source": "Jerusalem Post - Ukraine Russia",
+    "published_at": "2026-12-29T16:44:03.288417+00:00"
+  },
+  {
+    "url": "https://kyivindependent.com/kyiv-halts-most-electric-public-transport-services-as-russian-strikes-strain-power-supply/",
+    "title": "Kyiv halts most electric public transport services as Russian strikes strain power supply",
+    "source": "The Kyiv Independent",
+    "published_at": "2026-12-29T16:44:06.242643+00:00"
+  },
+  {
+    "url": "https://www.ukrinform.net/rubric-polytics/4199957-un-security-council-to-meet-over-us-strike-on-cuba.html",
+    "title": "UN Security Council to meet over U.S. strike on Cuba",
+    "source": "Ukrinform",
+    "published_at": "2026-12-29T16:44:09.374442+00:00"
   }
 ]

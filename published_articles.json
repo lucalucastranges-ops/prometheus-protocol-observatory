@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://www.jpost.com/middle-east/iran-news/article-919118",
-    "title": "Iraq taps Iran-allied militia chief to help halt escalating strikes on oil tankers - analysis",
-    "source": "Jerusalem Post - Iran",
-    "published_at": "2026-12-23T11:31:31.287938+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/middle-east/article-919092",
-    "title": "Pakistani airstrike in Afghanistan kills a dozen people, Taliban says civilians killed",
-    "source": "Jerusalem Post - Middle East",
-    "published_at": "2026-12-23T11:31:34.747271+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/middle-east/article-919089",
-    "title": "Hezbollah blocks roads across Lebanon in widest protest yet against arms crackdown",
-    "source": "Jerusalem Post - Middle East",
-    "published_at": "2026-12-23T11:31:37.379009+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/diaspora/antisemitism/article-919127",
-    "title": "California prosecutors drop charges against pro-Palestinian campus protesters",
-    "source": "Jerusalem Post - Antisemitism",
-    "published_at": "2026-12-23T11:31:40.432231+00:00"
-  },
-  {
-    "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-702-011-troops-in-ukraine-since-feb-24-2022/",
-    "title": "General Staff: Russia has lost 1,702,011 troops in Ukraine since Feb. 24, 2022",
-    "source": "The Kyiv Independent",
-    "published_at": "2026-12-23T11:31:43.025847+00:00"
-  },
-  {
-    "url": "https://www.thehindu.com/news/international/captured-convicted-and-assassinated-2026-a-year-of-turmoil-for-world-leaders/article71840274.ece",
-    "title": "Captured, convicted, and assassinated: 2026 — a year of turmoil for world leaders",
-    "source": "The Hindu",
-    "published_at": "2026-12-23T11:31:45.545340+00:00"
-  },
-  {
     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919147",
     "title": "Liberman seeks to prosecute Netanyahu over 'last-minute' Iran strike order - exclusive",
     "source": "Jerusalem Post - Diplomacy",
@@ -1006,5 +970,41 @@
     "title": "也门胡塞武装称沙特袭击红海港口城市穆哈已致37人死亡",
     "source": "China News Service [China mainland - state-affiliated]",
     "published_at": "2026-12-30T06:44:10.619268+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/article-919791",
+    "title": "Flydubai co-pilot to be tried for murder in UAE over suicide crash plan in Israel",
+    "source": "Jerusalem Post - Middle East",
+    "published_at": "2026-12-30T11:43:47.090853+00:00"
+  },
+  {
+    "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/",
+    "title": "Russian attacks cut power, heating and water hours before New Year's ceasefire, as 8 killed, 56 injured across Ukraine",
+    "source": "The Kyiv Independent",
+    "published_at": "2026-12-30T11:43:50.251527+00:00"
+  },
+  {
+    "url": "https://kyivindependent.com/russias-arctic-lng-fleet-is-empty-with-nowhere-to-go-days-before-eu-ban/",
+    "title": "Russia's Arctic LNG fleet is empty with nowhere to go days before EU ban",
+    "source": "The Kyiv Independent",
+    "published_at": "2026-12-30T11:43:53.245295+00:00"
+  },
+  {
+    "url": "https://www.ukrinform.net/rubric-ato/4200165-kyiv-missile-attack-toll-rises-to-four-injured.html",
+    "title": "Kyiv missile attack toll rises to four injured",
+    "source": "Ukrinform",
+    "published_at": "2026-12-30T11:43:55.373168+00:00"
+  },
+  {
+    "url": "https://www.theafricareport.com/440829/who-are-the-mahamid-the-arabs-declared-persona-non-grata-by-niger-leader-tiani/",
+    "title": "Who are the Mahamid, the Arabs declared persona non grata by Niger leader Tiani?",
+    "source": "The Africa Report",
+    "published_at": "2026-12-30T11:44:03.323686+00:00"
+  },
+  {
+    "url": "http://www.africanews.com/2026/12/30/ivory-coast-sending-hundreds-of-troops-to-join-haiti-anti-gang-force/",
+    "title": "Ivory Coast sending hundreds of troops to join Haiti anti-gang force",
+    "source": "Africanews",
+    "published_at": "2026-12-30T11:44:08.349017+00:00"
   }
 ]

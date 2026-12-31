@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://www.jpost.com/middle-east/article-919326",
-    "title": "Attack on Iraqi Kataib Hezbollah kills five, two sailors go missing in Strait of Hormuz near Oman",
-    "source": "Jerusalem Post - Middle East",
-    "published_at": "2026-12-24T21:31:25.390623+00:00"
-  },
-  {
-    "url": "https://kyivindependent.com/who-cares-it-wont-withstand-a-missile-ukraine-uncovers-alleged-corruption-in-energy-protection-projects/",
-    "title": "'Who cares — it won't withstand a missile': Law enforcement uncovers alleged corruption in energy protection projects",
-    "source": "The Kyiv Independent",
-    "published_at": "2026-12-24T21:31:28.926306+00:00"
-  },
-  {
-    "url": "https://www.ukrinform.net/rubric-society/4198697-zaporizhzhia-receives-18-additional-generators.html",
-    "title": "Zaporizhzhia receives 18 additional generators",
-    "source": "Ukrinform",
-    "published_at": "2026-12-24T21:31:31.248852+00:00"
-  },
-  {
-    "url": "http://www.africanews.com/2026/12/24/saddam-haftar-attends-military-drills-after-appointment-as-eastern-libya-army-chief/",
-    "title": "Saddam Haftar attends military drills after appointment as eastern Libya army chief",
-    "source": "Africanews",
-    "published_at": "2026-12-24T21:31:37.379915+00:00"
-  },
-  {
-    "url": "https://www.thehindu.com/news/international/bangladesh-inks-deal-for-purchase-of-chinese-j-10ce-fighter-jets/article71854133.ece",
-    "title": "Bangladesh inks deal for purchase of Chinese J-10CE fighter jets",
-    "source": "The Hindu",
-    "published_at": "2026-12-24T21:31:40.064580+00:00"
-  },
-  {
-    "url": "https://www.hindustantimes.com/world-news/us-news/us-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-memos-say-101798143486650.html",
-    "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
-    "source": "Hindustan Times",
-    "published_at": "2026-12-24T21:31:42.755681+00:00"
-  },
-  {
     "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919339",
     "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
     "source": "Jerusalem Post - Ukraine Russia",
@@ -1114,5 +1078,41 @@
     "title": "Cuba: Some flights to Havana resume after US military strikes",
     "source": "Africanews",
     "published_at": "2026-12-31T16:42:11.750278+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/iran-news/article-920000",
+    "title": "Trump to 'decide within days' on Iran strikes amid escalation in Hormuz strait, sources tell 'Post'",
+    "source": "Jerusalem Post - Iran",
+    "published_at": "2026-12-31T21:43:40.485795+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/article-920014",
+    "title": "Qatari emir, Trump discuss efforts to prevent widening of regional conflict, statement says",
+    "source": "Jerusalem Post - Middle East",
+    "published_at": "2026-12-31T21:43:43.332579+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/article-920011",
+    "title": "Palestinian American held by Israel begins hunger strike ahead of military court hearing, wife says",
+    "source": "Jerusalem Post - Middle East",
+    "published_at": "2026-12-31T21:43:46.450547+00:00"
+  },
+  {
+    "url": "https://kyivindependent.com/russia-loses-nearly-100-000-more-troops-in-2026-than-in-2025-military-says/",
+    "title": "Russia loses nearly 100,000 more troops in 2026 than in 2025, military says",
+    "source": "The Kyiv Independent",
+    "published_at": "2026-12-31T21:43:49.050182+00:00"
+  },
+  {
+    "url": "http://www.africanews.com/2026/12/31/people-in-burkina-faso-express-solidarity-with-citizens-of-cuba/",
+    "title": "People in Burkina Faso express solidarity with citizens of Cuba",
+    "source": "Africanews",
+    "published_at": "2026-12-31T21:43:51.178713+00:00"
+  },
+  {
+    "url": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece",
+    "title": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
+    "source": "The Hindu",
+    "published_at": "2026-12-31T21:43:54.124818+00:00"
   }
 ]

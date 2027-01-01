@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919367",
-    "title": "Coalition MKs fear for their safety as protests escalate, warn of repeat of 2021 riots",
-    "source": "Jerusalem Post - Diplomacy",
-    "published_at": "2026-12-25T16:31:16.127141+00:00"
-  },
-  {
-    "url": "https://www.jpost.com/international/article-919357",
-    "title": "NATO backs Finland after air force downs suspected Russian cruise missile in forest",
-    "source": "Jerusalem Post - Ukraine Russia",
-    "published_at": "2026-12-25T16:31:18.748575+00:00"
-  },
-  {
-    "url": "http://www.africanews.com/2026/12/25/ugandan-ex-army-chief-freed-from-detention-political-party/",
-    "title": "Ugandan ex-army chief freed from detention: political party",
-    "source": "Africanews",
-    "published_at": "2026-12-25T16:31:21.577033+00:00"
-  },
-  {
-    "url": "http://www.africanews.com/2026/12/25/haiti-port-au-prince-residents-reclaim-public-park-as-security-improves/",
-    "title": "Haiti: Port-au-Prince residents reclaim public park as security improves",
-    "source": "Africanews",
-    "published_at": "2026-12-25T16:31:24.426037+00:00"
-  },
-  {
-    "url": "https://www.thehindu.com/news/international/vessel-struck-at-yemens-ras-isa-port-military-sources-say/article71856564.ece",
-    "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
-    "source": "The Hindu",
-    "published_at": "2026-12-25T16:31:27.444638+00:00"
-  },
-  {
-    "url": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece",
-    "title": "Sudan's military says RSF crossed border from Ethiopia, fighting continues",
-    "source": "The Hindu",
-    "published_at": "2026-12-25T16:31:30.410047+00:00"
-  },
-  {
     "url": "https://www.jpost.com/middle-east/article-919365",
     "title": "Houthis say Saudi attack on Yemen's Ras Isa port killed two, vessel struck off Saudi Arabia",
     "source": "Jerusalem Post - Middle East",
@@ -1114,5 +1078,41 @@
     "title": "Iran to host regional summit as U.S. weighs new attacks",
     "source": "The Hindu",
     "published_at": "2027-01-01T11:44:07.498338+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/article-920054",
+    "title": "CENTCOM outlines US naval presence in Middle East as Trump weighs renewed Iran strikes",
+    "source": "Jerusalem Post - Middle East",
+    "published_at": "2027-01-01T16:43:38.406218+00:00"
+  },
+  {
+    "url": "https://www.jpost.com/middle-east/article-919927",
+    "title": "The battle for a new Middle East: What 2027 holds for Israel and its neighbors - analysis",
+    "source": "Jerusalem Post - Middle East",
+    "published_at": "2027-01-01T16:43:41.202831+00:00"
+  },
+  {
+    "url": "https://kyivindependent.com/what-ukrainian-norwegian-desna-air-defense-system-could-mean-for-russian-strikes/",
+    "title": "What Ukrainian-Norwegian Desna air defense system could mean for Russian strikes",
+    "source": "The Kyiv Independent",
+    "published_at": "2027-01-01T16:43:44.152110+00:00"
+  },
+  {
+    "url": "https://www.ukrinform.net/rubric-polytics/4200964-trump-does-not-rule-out-sending-us-troops-to-cuba.html",
+    "title": "Trump does not rule out sending U.S. troops to Cuba",
+    "source": "Ukrinform",
+    "published_at": "2027-01-01T16:43:46.952528+00:00"
+  },
+  {
+    "url": "http://www.africanews.com/2027/01/01/iran-denies-sending-weapons-to-cuba-following-us-claim/",
+    "title": "Iran denies sending weapons to Cuba following US claim",
+    "source": "Africanews",
+    "published_at": "2027-01-01T16:43:49.605633+00:00"
+  },
+  {
+    "url": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
+    "title": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
+    "source": "The Hindu",
+    "published_at": "2027-01-01T16:43:53.232276+00:00"
   }
 ]
